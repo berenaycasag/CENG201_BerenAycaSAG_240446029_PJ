@@ -2,9 +2,10 @@ package PART2;
 
 public class PART2Main {
     public static void main(String[] args) {
+        // Creates an empty boarding queue.
         BoardingQueue queue = new BoardingQueue();
 
-        // Add eight boarding requests.
+        // Add eight boarding requests to demonstrate FIFO behavior.
         for (int id = 201; id <= 208; id++) {
             queue.enqueue(new BoardingRequest(id, "TK202", id * 1000L));
         }

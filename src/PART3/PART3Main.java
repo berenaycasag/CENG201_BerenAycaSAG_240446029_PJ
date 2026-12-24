@@ -2,6 +2,7 @@ package PART3;
 
 public class PART3Main {
     public static void main(String[] args) {
+        // Creates an empty boarding stack.
         BoardingStack stack = new BoardingStack();
 
         // Add five boarding records.

@@ -1,5 +1,6 @@
 package PART4;
 
+// Creates the main airport management system.
 public class PART4Main {
     public static void main(String[] args) {
         AirportSystem airport = new AirportSystem();

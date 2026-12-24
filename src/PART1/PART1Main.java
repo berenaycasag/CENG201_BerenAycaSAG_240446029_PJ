@@ -2,6 +2,7 @@ package PART1;
 
 public class PART1Main {
     public static void main(String[] args) {
+        // Creates an empty passenger list.
         PassengerList passengers = new PassengerList();
 
         // Add five passengers.
@@ -11,11 +12,12 @@ public class PART1Main {
         passengers.addPassenger(new Passenger(104, "Dilara", "TK101", "Economy", 3));
         passengers.addPassenger(new Passenger(105, "Nur", "TK101", "Business", 2));
 
-        // Remove one passenger by ID.
+        // Remove one passenger by ID is 103.
         passengers.removePassenger(103);
 
-        // Search for a passenger.
+        // Search for a passenger with ID 104.
         Passenger result = passengers.findPassenger(104);
+        // Checks whether the passenger was found.
         if (result != null) {
             System.out.println("Passenger found: " + result);
         } else {
