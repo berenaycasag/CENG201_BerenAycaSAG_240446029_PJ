@@ -6,11 +6,11 @@ public class PART1Main {
         PassengerList passengers = new PassengerList();
 
         // Add five passengers.
-        passengers.addPassenger(new Passenger(101, "Beren", "TK101", "Business", 1));
-        passengers.addPassenger(new Passenger(102, "Ece", "TK101", "Economy", 2));
-        passengers.addPassenger(new Passenger(103, "Zeynep", "TK101", "First", 1));
-        passengers.addPassenger(new Passenger(104, "Dilara", "TK101", "Economy", 3));
-        passengers.addPassenger(new Passenger(105, "Nur", "TK101", "Business", 2));
+        passengers.addPassenger(new Passenger(101, "Beren Ayça SAĞ", "TK101", "Business", 1));
+        passengers.addPassenger(new Passenger(102, "Nehir Ece ALKAN", "TK101", "Economy", 2));
+        passengers.addPassenger(new Passenger(103, "Zeynep DEMIRKAPU", "TK101", "First", 1));
+        passengers.addPassenger(new Passenger(104, "Dilara ALTINAY", "TK101", "Economy", 3));
+        passengers.addPassenger(new Passenger(105, "Ipek Nur KARA", "TK101", "Business", 2));
 
         // Remove one passenger by ID is 103.
         passengers.removePassenger(103);

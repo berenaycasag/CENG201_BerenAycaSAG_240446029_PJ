@@ -6,16 +6,16 @@ public class PART4Main {
         AirportSystem airport = new AirportSystem();
 
         // Add ten passengers.
-        airport.addPassenger(new Passenger(101, "Defne", "TK101", "Business", 1));
-        airport.addPassenger(new Passenger(102, "Lal", "TK101", "Economy", 3));
-        airport.addPassenger(new Passenger(103, "Hatice", "TK101", "First", 1));
-        airport.addPassenger(new Passenger(104, "Metin", "TK101", "Economy", 2));
-        airport.addPassenger(new Passenger(105, "Kaan", "TK101", "Business", 2));
-        airport.addPassenger(new Passenger(106, "Elif", "TK101", "First", 1));
-        airport.addPassenger(new Passenger(107, "Ece", "TK101", "Economy", 3));
-        airport.addPassenger(new Passenger(108, "Zeynep", "TK101", "Business", 2));
-        airport.addPassenger(new Passenger(109, "Demir", "TK101", "Economy", 1));
-        airport.addPassenger(new Passenger(110, "Buse", "TK101", "First", 1));
+        airport.addPassenger(new Passenger(101, "Defne Lal ATAK", "TK101", "Business", 1));
+        airport.addPassenger(new Passenger(102, "Nehir CALISKAN", "TK101", "Economy", 3));
+        airport.addPassenger(new Passenger(103, "Hatice ALPASLAN", "TK101", "First", 1));
+        airport.addPassenger(new Passenger(104, "Metin DEMIR", "TK101", "Economy", 2));
+        airport.addPassenger(new Passenger(105, "Kaan BAYDEMIR", "TK101", "Business", 2));
+        airport.addPassenger(new Passenger(106, "Elif AKYOL", "TK101", "First", 1));
+        airport.addPassenger(new Passenger(107, "Ece SUNGU", "TK101", "Economy", 3));
+        airport.addPassenger(new Passenger(108, "Sena SARI", "TK101", "Business", 2));
+        airport.addPassenger(new Passenger(109, "Lidya PINAR ", "TK101", "Economy", 1));
+        airport.addPassenger(new Passenger(110, "Ceren ZAFER", "TK101", "First", 1));
 
         // Add five boarding requests.
         for (int id = 101; id <= 105; id++) {
