@@ -2,9 +2,7 @@ package PART3;
 
 // This class stores information about a completed boarding record.
 public class BoardingRecord {
-    // Stores the passenger's unique ID.
     int passengerId;
-    // Stores the flight number related to the record.
     String flightNumber;
     // Stores the request timestamp.
     long requestTime;

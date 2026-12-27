@@ -25,6 +25,7 @@ public class AirportSystem {
 
     // Processes the first boarding request and creates a boarding record
     // if the passenger exists and the flight number matches.
+    // binis istegini isleme.
     public void processBoardingRequest() {
         // Takes the first boarding request from the queue.
         BoardingRequest request = boardingQueue.dequeue();
@@ -35,7 +36,7 @@ public class AirportSystem {
             return;
         }
 
-        // Finds the passenger using the ID stored in the request.
+        // Finds the passenger using the ID in the request list.
         Passenger passenger = passengerList.findPassenger(request.passengerId);
 
         // Checks whether the passenger exists and belongs to the requested flight.
@@ -46,7 +47,7 @@ public class AirportSystem {
             return;
         }
 
-        // Creates a record after a valid boarding request is processed.
+        //If everything is correct, we generate a boarding receipt from this slip.
         BoardingRecord record = new BoardingRecord(
                 request.passengerId, request.flightNumber, request.requestTime);
         // Saves the completed boarding operation in the stack.
@@ -55,7 +56,7 @@ public class AirportSystem {
         System.out.println("Boarding processed: " + passenger.name);
     }
 
-    // Assigns a numerical rank to each ticket class for sorting.
+    //We assign a number to each of the terms "Economy", "Business", and "First".
     private int ticketRank(String ticketClass) {
         if (ticketClass.equalsIgnoreCase("Economy")) return 1;
         if (ticketClass.equalsIgnoreCase("Business")) return 2;
@@ -82,9 +83,9 @@ public class AirportSystem {
         if (left < right) {
             // Finds the middle position to divide the array.
             int middle = left + (right - left) / 2;
-            // Sorts the left half of the array.
+            // Sorts the left half.
             mergeSort(array, left, middle);
-            // Sorts the right half of the array.
+            // Sorts the right half.
             mergeSort(array, middle + 1, right);
             // Combines the two sorted halves into one sorted section.
             merge(array, left, middle, right);
@@ -92,6 +93,7 @@ public class AirportSystem {
     }
 
     // Merges two sorted parts of the array in the correct order.
+    //birlestirme kismi
     private void merge(Passenger[] array, int left, int middle, int right) {
         int leftSize = middle - left + 1;
         int rightSize = right - middle;
@@ -102,7 +104,7 @@ public class AirportSystem {
 
         // Copies the left part into the temporary left array.
         for (int i = 0; i< leftSize; i++)
-            leftArray[i] = array[ middle + 1 + i];
+            leftArray[i] = array[ left + i ];
         // Copies the right part into the temporary right array
         for (int j = 0; j < rightSize; j++)
             rightArray[j] = array[middle + 1 + j];

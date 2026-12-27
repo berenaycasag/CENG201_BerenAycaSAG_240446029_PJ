@@ -2,9 +2,7 @@ package PART2;
 
 // This class stores the information of a passenger's boarding request.
 public class BoardingRequest {
-    // Stores the ID of the passenger making the request.
     int passengerId;
-    // Stores the flight number.
     String flightNumber;
     // Stores the time when the request was created.
     long requestTime;

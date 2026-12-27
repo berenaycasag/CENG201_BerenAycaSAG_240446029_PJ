@@ -5,7 +5,7 @@ public class BoardingQueue {
     private class Node {
         BoardingRequest data;
         Node next;
-
+        // Initializes boarding requests.
         Node(BoardingRequest data) {
             this.data = data;
             this.next = null;
@@ -59,7 +59,7 @@ public class BoardingQueue {
         return count;
     }
 
-    // Displays all requests from front to rear.
+    // Displays all requests.
     public void printQueue() {
         if (front == null) {
             System.out.println("Boarding queue is empty.");

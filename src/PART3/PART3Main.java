@@ -12,7 +12,7 @@ public class PART3Main {
 
         System.out.println("Most recent record: " + stack.peek());
 
-        // Remove two records from the top of the stack.
+        // Remove two records from the top.
         for (int i = 0; i < 2; i++) {
             System.out.println("Removed record: " + stack.pop());
         }

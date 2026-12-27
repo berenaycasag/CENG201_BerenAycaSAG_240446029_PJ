@@ -2,20 +2,19 @@ package PART4;
 
 // Implements a custom queue using linked list nodes.
 public class BoardingQueue {
-    // Represents a node in the linked list.
+    // Represents a node.
     private static class Node {
         // Stores the boarding request.
         BoardingRequest data;
-        // Points to the next node in the queue.
         Node next;
         Node(BoardingRequest data) { this.data = data; }
     }
 
     // Points to the first request in the queue.
     private Node front;
-    // Points to the last request in the queue.
+    // Points to the last request.
     private Node rear;
-    // Stores the number of requests in the queue.
+    // Stores the number of requests.
     private int count;
 
     // Adds a new boarding request to the rear of the queue.
@@ -33,7 +32,7 @@ public class BoardingQueue {
         count++;
     }
 
-    // Removes and returns the first request from the queue.
+    // Removes and returns the first request.
     public BoardingRequest dequeue() {
         // Checks whether the queue is empty.
         if (front == null) return null;
@@ -50,7 +49,7 @@ public class BoardingQueue {
         return removed;
     }
 
-    // Returns the total number of requests in the queue.
+    // Returns the total number of requests.
     public int size() { return count; }
 
     // Prints all requests currently in the queue.
@@ -64,7 +63,7 @@ public class BoardingQueue {
         // Continues until all nodes have been visited.
         while (current != null) {
             System.out.println(current.data);
-            // Moves to the next node.
+
             current = current.next;
         }
     }

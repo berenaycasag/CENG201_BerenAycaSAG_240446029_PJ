@@ -2,14 +2,14 @@ package PART4;
 
 // Represents a passenger registered in the airport system.
 public class Passenger {
-    // Stores the passenger's personal and flight information.
+    // Stores the passenger's personal and flight informations.
     int passengerId;
     String name;
     String flightNumber;
     String ticketClass;
     int boardingGroup;
 
-    // Initializes the passenger object with the given values.
+    // Initializes the passenger object.
     public Passenger(int passengerId, String name, String flightNumber,
                      String ticketClass, int boardingGroup) {
         this.passengerId = passengerId;

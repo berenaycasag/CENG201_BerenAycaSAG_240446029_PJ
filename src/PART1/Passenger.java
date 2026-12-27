@@ -9,7 +9,7 @@ public class Passenger {
     String ticketClass;
     int boardingGroup;
 
-    // This constructor initializes a passenger with the given information.
+    //constructor initializes a passenger with given informations.
     public Passenger(int passengerId, String name, String flightNumber,
                      String ticketClass, int boardingGroup) {
         this.passengerId = passengerId;

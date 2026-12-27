@@ -33,8 +33,9 @@ public class PART4Main {
             airport.processBoardingRequest();
         }
 
-        // Display the final state and sort passengers.
+        // Display the final state.
         airport.printSystemState();
+        // Sort passengers.
         airport.mergeSortPassengers();
     }
 }

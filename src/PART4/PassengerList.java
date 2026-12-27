@@ -9,10 +9,10 @@ public class PassengerList {
         Node(Passenger data) { this.data = data; }
     }
 
-    // Points to the first passenger in the linked list.
+    // Points to the first passenger.
     private Node head;
 
-    // Adds a new passenger to the end of the passenger list.
+    // Adds a new passenger to the end of the list.
     public void addPassenger(Passenger passenger) {
         Node newNode = new Node(passenger);
         if (head == null) {

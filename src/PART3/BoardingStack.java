@@ -12,21 +12,21 @@ public class BoardingStack {
         }
     }
 
-    // Top points to the most recently added record in the stack.
+    // Top points to the last added record to stack
     private Node top;
 
-    // Adds a new boarding record to the top of the stack.
+    // Adds a new boarding record to stack
     public void push(BoardingRecord record) {
         Node newNode = new Node(record);
         // Connects the new node to the previous top node.
         newNode.next = top;
-        // Updates top to point to the newly added node.
+        // Updates top.
         top = newNode;
     }
 
     // Removes and returns the most recently added record.
     public BoardingRecord pop() {
-        // Returns null if the stack is empty.
+        // if stack empty return null
         if (top == null) {
             return null;
         }
@@ -37,7 +37,7 @@ public class BoardingStack {
         return removed;
     }
 
-    // Returns the top record without removing it from the stack.
+    // Returns the top record without removing
     public BoardingRecord peek() {
         if (top == null) {
             return null;
@@ -45,7 +45,7 @@ public class BoardingStack {
         return top.data;
     }
 
-    // Displays all boarding records starting from the top.
+    // Prints boarding records starting from the top.
     public void printStack() {
         if (top == null) {
             System.out.println("Boarding stack is empty.");

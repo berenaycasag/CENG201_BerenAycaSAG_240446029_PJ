@@ -5,17 +5,17 @@ public class PassengerList {
     private class Node {
         // Stores the passenger information.
         Passenger data;
-        // Points to the next node in the list.
+        // Points to the next node.
         Node next;
 
-        // Creates a new node and initializes its next reference as null.
+        // Creates a new node, initializes its next reference is null.
         Node(Passenger data) {
             this.data = data;
             this.next = null;
         }
     }
 
-    // Head points to the first node of the linked list.
+    // Head points to the first node.
     private Node head;
 
     // Adds a new passenger to the end of the linked list.
@@ -72,7 +72,7 @@ public class PassengerList {
             }
             current = current.next;
         }
-        // Returns null if no passenger with the given ID exists.
+        // Returns null if there is no passenger with that ID.
         return null;
     }
 
